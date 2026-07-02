@@ -4,6 +4,10 @@
 
 `index.html`
 
+已发布链接：
+
+https://frzy66k-design.github.io/guangdongblog/
+
 ## 微信群分享方式
 
 最稳的分享方式是把整个 `guangzhou-blog` 目录上传到任意静态托管服务，例如 GitHub Pages、Vercel、Netlify、腾讯云 COS 静态网站或公司/个人服务器，然后把公开链接发到微信群。
