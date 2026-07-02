@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>广州 36 小时：住北京路，吃进老城的夜色里</title>
+    <meta
+      name="description"
+      content="一份适合微信群转发的广州一天半个人旅行博客：北京路出发，珠江夜游、陈家祠、永庆坊、沙面、早茶和西关美食。"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="广州 36 小时：住北京路，吃进老城的夜色里" />
+    <meta
+      property="og:description"
+      content="不跨城、不赶路：北京路夜逛、珠江夜游、陈家祠、西关街巷、沙面散步和一整天的广府美食。"
+    />
+    <meta property="og:image" content="assets/guangzhou-36h-hero.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d3438" />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #142022;
+        --muted: #5f6b70;
+        --paper: #fbfbf8;
+        --panel: #ffffff;
+        --line: #d8ddd6;
+        --river: #0d3438;
+        --jade: #1f7a65;
+        --cinnabar: #b23a2f;
+        --amber: #c9872d;
+        --sky: #31658d;
+        --shadow: 0 18px 42px rgba(20, 32, 34, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          "PingFang SC",
+          "Microsoft YaHei",
+          "Noto Sans CJK SC",
+          Arial,
+          sans-serif;
+        line-height: 1.7;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      button {
+        font: inherit;
+      }
+
+      .hero {
+        min-height: 92vh;
+        display: grid;
+        align-items: end;
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(180deg, rgba(8, 24, 27, 0.12), rgba(8, 24, 27, 0.84)),
+          url("assets/guangzhou-36h-hero.png") center / cover;
+        color: #fff;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 5rem;
+        background: linear-gradient(180deg, transparent, var(--paper));
+      }
+
+      .hero-inner,
+      .section-inner,
+      .footer-inner {
+        width: min(1120px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        padding: 6rem 0 8rem;
+      }
+
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin: 0 0 1rem;
+        padding: 0.36rem 0.7rem;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 999px;
+        background: rgba(13, 52, 56, 0.4);
+        backdrop-filter: blur(10px);
+        font-size: 0.9rem;
+      }
+
+      .dot {
+        width: 0.46rem;
+        height: 0.46rem;
+        border-radius: 50%;
+        background: var(--amber);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin-bottom: 1.2rem;
+        font-size: 4.15rem;
+        line-height: 1.08;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 670px;
+        margin-bottom: 1.8rem;
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 1.18rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+      }
+
+      .btn {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border: 0;
+        border-radius: 8px;
+        padding: 0.72rem 1rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        background: #fff;
+        color: var(--river);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+      }
+
+      .btn-ghost {
+        border: 1px solid rgba(255, 255, 255, 0.38);
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+      }
+
+      .quickbar {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        border-bottom: 1px solid rgba(216, 221, 214, 0.78);
+        background: rgba(251, 251, 248, 0.92);
+        backdrop-filter: blur(12px);
+      }
+
+      .quickbar .section-inner {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        min-height: 58px;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+
+      .quickbar .section-inner::-webkit-scrollbar {
+        display: none;
+      }
+
+      .quickbar a {
+        flex: 0 0 auto;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.95rem;
+        white-space: nowrap;
+      }
+
+      .quickbar a:hover {
+        color: var(--river);
+      }
+
+      section {
+        padding: 4.6rem 0;
+      }
+
+      .section-title {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 1.2rem;
+        align-items: end;
+        margin-bottom: 1.6rem;
+      }
+
+      h2 {
+        margin-bottom: 0.4rem;
+        font-size: 2rem;
+        line-height: 1.22;
+        letter-spacing: 0;
+      }
+
+      .eyebrow {
+        margin-bottom: 0.35rem;
+        color: var(--cinnabar);
+        font-weight: 700;
+      }
+
+      .subcopy {
+        max-width: 680px;
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: #fff;
+      }
+
+      .stat {
+        min-height: 132px;
+        padding: 1.2rem;
+        border-right: 1px solid var(--line);
+      }
+
+      .stat:last-child {
+        border-right: 0;
+      }
+
+      .stat strong {
+        display: block;
+        margin-bottom: 0.45rem;
+        color: var(--river);
+        font-size: 1.36rem;
+        line-height: 1.2;
+      }
+
+      .stat span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .route-strip {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        overflow-x: auto;
+        padding: 1rem 0 0.2rem;
+        scrollbar-width: none;
+      }
+
+      .route-strip::-webkit-scrollbar {
+        display: none;
+      }
+
+      .route-node {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        min-height: 38px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.42rem 0.8rem;
+        background: #fff;
+        color: var(--river);
+        font-size: 0.95rem;
+        white-space: nowrap;
+      }
+
+      .route-arrow {
+        flex: 0 0 auto;
+        color: var(--amber);
+        font-weight: 800;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr 1fr;
+        grid-template-rows: 250px 250px;
+        gap: 1rem;
+      }
+
+      .photo-tile {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        background:
+          linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.62)),
+          url("assets/guangzhou-36h-hero.png") center / cover;
+        box-shadow: var(--shadow);
+      }
+
+      .photo-tile:first-child {
+        grid-row: span 2;
+        background-position: center;
+      }
+
+      .photo-tile:nth-child(2) {
+        background-position: 28% center;
+      }
+
+      .photo-tile:nth-child(3) {
+        background-position: 72% center;
+      }
+
+      .photo-tile:nth-child(4) {
+        background-position: 52% 76%;
+      }
+
+      .photo-tile:nth-child(5) {
+        background-position: 18% 72%;
+      }
+
+      .photo-caption {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 1rem;
+        color: #fff;
+      }
+
+      .photo-caption strong {
+        display: block;
+        font-size: 1.02rem;
+      }
+
+      .photo-caption span {
+        display: block;
+        color: rgba(255, 255, 255, 0.82);
+        font-size: 0.88rem;
+      }
+
+      .timeline {
+        position: relative;
+        display: grid;
+        gap: 1rem;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        top: 0.4rem;
+        bottom: 0.4rem;
+        left: 5.35rem;
+        width: 1px;
+        background: var(--line);
+      }
+
+      .time-card {
+        display: grid;
+        grid-template-columns: 4.6rem minmax(0, 1fr);
+        gap: 1.5rem;
+        position: relative;
+      }
+
+      .time {
+        color: var(--river);
+        font-weight: 800;
+        line-height: 1.25;
+      }
+
+      .time-card article {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--panel);
+        padding: 1.25rem;
+        box-shadow: 0 12px 28px rgba(20, 32, 34, 0.06);
+      }
+
+      .time-card article::before {
+        content: "";
+        position: absolute;
+        top: 0.45rem;
+        left: 5rem;
+        width: 0.7rem;
+        height: 0.7rem;
+        border: 3px solid var(--paper);
+        border-radius: 50%;
+        background: var(--jade);
+      }
+
+      .time-card h3 {
+        margin-bottom: 0.35rem;
+        font-size: 1.15rem;
+        line-height: 1.35;
+      }
+
+      .time-card p {
+        margin-bottom: 0.75rem;
+        color: var(--muted);
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+
+      .chip {
+        border: 1px solid rgba(31, 122, 101, 0.22);
+        border-radius: 999px;
+        padding: 0.22rem 0.58rem;
+        background: rgba(31, 122, 101, 0.08);
+        color: var(--jade);
+        font-size: 0.85rem;
+      }
+
+      .day-band {
+        background: #eef4f1;
+      }
+
+      .food-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .food-card {
+        min-height: 260px;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        overflow: hidden;
+      }
+
+      .food-visual {
+        height: 112px;
+        display: grid;
+        place-items: center;
+        background:
+          linear-gradient(135deg, rgba(13, 52, 56, 0.92), rgba(49, 101, 141, 0.86)),
+          url("assets/guangzhou-36h-hero.png") center / cover;
+        color: #fff;
+      }
+
+      .food-card:nth-child(2) .food-visual {
+        background:
+          linear-gradient(135deg, rgba(178, 58, 47, 0.9), rgba(201, 135, 45, 0.82)),
+          url("assets/guangzhou-36h-hero.png") 58% 70% / cover;
+      }
+
+      .food-card:nth-child(3) .food-visual {
+        background:
+          linear-gradient(135deg, rgba(31, 122, 101, 0.9), rgba(13, 52, 56, 0.78)),
+          url("assets/guangzhou-36h-hero.png") 26% 58% / cover;
+      }
+
+      .food-mark {
+        display: inline-grid;
+        place-items: center;
+        width: 64px;
+        height: 64px;
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.12);
+        font-weight: 800;
+      }
+
+      .food-body {
+        flex: 1;
+        padding: 1.15rem;
+      }
+
+      .food-body h3 {
+        margin-bottom: 0.4rem;
+        font-size: 1.12rem;
+      }
+
+      .food-body p {
+        color: var(--muted);
+      }
+
+      .compact-list {
+        display: grid;
+        gap: 0.65rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .compact-list li {
+        display: grid;
+        grid-template-columns: 0.55rem minmax(0, 1fr);
+        gap: 0.55rem;
+        color: var(--muted);
+      }
+
+      .compact-list li::before {
+        content: "";
+        width: 0.42rem;
+        height: 0.42rem;
+        margin-top: 0.67rem;
+        border-radius: 50%;
+        background: var(--amber);
+      }
+
+      .share-panel {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 2rem;
+        align-items: start;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 2rem 0;
+      }
+
+      .share-copy {
+        min-height: 216px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        padding: 1.1rem;
+        color: var(--muted);
+        white-space: pre-wrap;
+      }
+
+      .share-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
+
+      .share-actions .btn {
+        background: var(--river);
+        color: #fff;
+      }
+
+      .share-actions .btn.alt {
+        border: 1px solid var(--line);
+        background: #fff;
+        color: var(--river);
+      }
+
+      .poster {
+        overflow: hidden;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: var(--shadow);
+      }
+
+      .poster img {
+        aspect-ratio: 4 / 5;
+        width: 100%;
+        object-fit: cover;
+      }
+
+      .poster-text {
+        padding: 1rem;
+      }
+
+      .poster-text strong {
+        display: block;
+        color: var(--river);
+        font-size: 1.08rem;
+      }
+
+      .poster-text span {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .sources {
+        border-top: 1px solid var(--line);
+        padding-top: 1.5rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .sources a {
+        color: var(--river);
+      }
+
+      footer {
+        padding: 3rem 0 4rem;
+        background: var(--river);
+        color: rgba(255, 255, 255, 0.82);
+      }
+
+      footer strong {
+        display: block;
+        margin-bottom: 0.4rem;
+        color: #fff;
+      }
+
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: 1.2rem;
+        z-index: 10;
+        width: min(420px, calc(100% - 32px));
+        transform: translate(-50%, 140%);
+        border-radius: 8px;
+        background: var(--river);
+        color: #fff;
+        padding: 0.85rem 1rem;
+        box-shadow: var(--shadow);
+        text-align: center;
+        transition: transform 0.22s ease;
+      }
+
+      .toast.show {
+        transform: translate(-50%, 0);
+      }
+
+      @media (max-width: 900px) {
+        h1 {
+          font-size: 2.7rem;
+        }
+
+        .stats,
+        .food-grid,
+        .share-panel {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .photo-grid {
+          grid-template-columns: 1fr 1fr;
+          grid-template-rows: repeat(3, 220px);
+        }
+
+        .photo-tile:first-child {
+          grid-column: span 2;
+          grid-row: span 1;
+        }
+
+        .share-panel {
+          align-items: stretch;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .hero-inner,
+        .section-inner,
+        .footer-inner {
+          width: min(100% - 28px, 1120px);
+        }
+
+        .hero {
+          min-height: 88vh;
+        }
+
+        .hero-inner {
+          padding: 5rem 0 6.5rem;
+        }
+
+        h1 {
+          font-size: 2.15rem;
+        }
+
+        h2 {
+          font-size: 1.55rem;
+        }
+
+        .lead {
+          font-size: 1rem;
+        }
+
+        section {
+          padding: 3.4rem 0;
+        }
+
+        .section-title,
+        .stats,
+        .food-grid,
+        .share-panel {
+          grid-template-columns: 1fr;
+        }
+
+        .stat {
+          min-height: auto;
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .stat:last-child {
+          border-bottom: 0;
+        }
+
+        .photo-grid {
+          grid-template-columns: 1fr;
+          grid-template-rows: repeat(5, 190px);
+        }
+
+        .photo-tile:first-child {
+          grid-column: span 1;
+        }
+
+        .timeline::before {
+          left: 4.55rem;
+        }
+
+        .time-card {
+          grid-template-columns: 3.8rem minmax(0, 1fr);
+          gap: 1.2rem;
+        }
+
+        .time-card article::before {
+          left: 4.2rem;
+        }
+
+        .share-copy {
+          min-height: 260px;
+        }
+
+        .quickbar .section-inner {
+          min-height: 52px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="kicker"><span class="dot"></span> 北京路附近出发的一天半广州行程</p>
+        <h1>广州 36 小时：住北京路，吃进老城的夜色里</h1>
+        <p class="lead">
+          不跨城市折腾，也不把假期排成拉练。第一晚先吃粤菜、看珠江夜景；第二天慢慢走陈家祠、永庆坊、沙面，再用一顿老广晚餐收尾。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#route">看路线</a>
+          <button class="btn btn-ghost" type="button" data-share-page>转发给群友</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="quickbar" aria-label="页面导航">
+      <div class="section-inner">
+        <a href="#route">路线概览</a>
+        <a href="#day0">Day 0</a>
+        <a href="#day1">Day 1</a>
+        <a href="#food">吃什么</a>
+        <a href="#share">微信群分享</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="route">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">总路线</p>
+              <h2>核心就三件事：老城、夜景、粤菜</h2>
+              <p class="subcopy">
+                住宿放在北京路附近，最大的好处是晚上不用追地铁末班车。吃饭、珠江夜游、北京路夜逛都能顺着来，第二天再往西关和沙面慢慢走。
+              </p>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="行程摘要">
+            <div class="stat">
+              <strong>1.5 天</strong>
+              <span>适合周末、短途出差后加玩、朋友小队伍。</span>
+            </div>
+            <div class="stat">
+              <strong>轻松强度</strong>
+              <span>少绕路，多留给吃饭、散步和临时停下来。</span>
+            </div>
+            <div class="stat">
+              <strong>住北京路</strong>
+              <span>夜游码头、老城美食、地铁换乘都比较顺。</span>
+            </div>
+            <div class="stat">
+              <strong>粤味密度高</strong>
+              <span>早茶、啫啫煲、煲仔饭、炖品、双皮奶全安排。</span>
+            </div>
+          </div>
+
+          <div class="route-strip" aria-label="主要路线">
+            <span class="route-node">北京路酒店</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">惠福路晚餐</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">珠江夜游</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">陈家祠</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">永庆坊</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">沙面</span>
+            <span class="route-arrow">→</span>
+            <span class="route-node">北京路收尾</span>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="图文印象">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">图文印象</p>
+              <h2>这趟广州，应该是亮着灯、冒着热气的</h2>
+              <p class="subcopy">
+                画面感可以很简单：珠江两岸的灯，砂锅里冲上来的锅气，老屋檐上的雕花，还有沙面树荫底下慢慢走的下午。
+              </p>
+            </div>
+          </div>
+          <div class="photo-grid">
+            <figure class="photo-tile">
+              <figcaption class="photo-caption">
+                <strong>珠江夜色</strong>
+                <span>第一晚坐船看广州塔和江岸灯光，省体力又有仪式感。</span>
+              </figcaption>
+            </figure>
+            <figure class="photo-tile">
+              <figcaption class="photo-caption">
+                <strong>早茶开局</strong>
+                <span>虾饺、烧卖、红米肠，早餐直接把广州感拉满。</span>
+              </figcaption>
+            </figure>
+            <figure class="photo-tile">
+              <figcaption class="photo-caption">
+                <strong>岭南建筑</strong>
+                <span>陈家祠别只拍门口，屋脊和梁架才是细节密集区。</span>
+              </figcaption>
+            </figure>
+            <figure class="photo-tile">
+              <figcaption class="photo-caption">
+                <strong>西关街巷</strong>
+                <span>永庆坊、恩宁路适合边走边吃甜品和牛杂。</span>
+              </figcaption>
+            </figure>
+            <figure class="photo-tile">
+              <figcaption class="photo-caption">
+                <strong>舒服收尾</strong>
+                <span>晚上回北京路，煲仔饭、炖品、双皮奶都不绕远。</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="day0" class="day-band">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Day 0 · 17:00 后</p>
+              <h2>先吃，再看夜景，最后逛回酒店</h2>
+              <p class="subcopy">
+                当天别安排太重。行李一放，直接进入“晚饭 + 江风 + 宵夜”的广州模式。
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="time-card">
+              <div class="time">17:00<br />18:30</div>
+              <article>
+                <h3>到酒店，放行李，轻装出门</h3>
+                <p>住北京路附近的优势从第一晚就开始体现：吃饭不远，夜游码头也顺，晚一点回来也不会狼狈。</p>
+                <div class="chips">
+                  <span class="chip">北京路</span>
+                  <span class="chip">少折腾</span>
+                  <span class="chip">先休整</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">18:30<br />20:00</div>
+              <article>
+                <h3>第一顿粤菜：惠食佳或北京路老广小馆</h3>
+                <p>
+                  想吃记忆点，就走啫啫煲路线：黄鳝、牛舌、乳鸽，热锅猛火很广东。想更轻松，就在惠福路、文明路附近吃煲仔饭、肠粉、烧鹅。
+                </p>
+                <div class="chips">
+                  <span class="chip">啫啫黄鳝</span>
+                  <span class="chip">古法烧乳鸽</span>
+                  <span class="chip">银记肠粉</span>
+                  <span class="chip">煲仔饭</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">20:00<br />21:30</div>
+              <article>
+                <h3>珠江夜游：选天字码头或大沙头码头</h3>
+                <p>
+                  不建议为了广州塔码头特意绕远。天字码头和大沙头码头离北京路更顺，买露天甲板票，江风和灯光都更有感觉。
+                </p>
+                <div class="chips">
+                  <span class="chip">天字码头</span>
+                  <span class="chip">大沙头码头</span>
+                  <span class="chip">薄外套</span>
+                  <span class="chip">别买太晚</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">21:30<br />23:00</div>
+              <article>
+                <h3>北京路夜逛：大佛寺、步行街、文明路炖品</h3>
+                <p>
+                  返程后可以走大佛寺夜景、北京路步行街、惠福东路和文明路小吃。宵夜别太重，一盅达杨原味炖品刚好。
+                </p>
+                <div class="chips">
+                  <span class="chip">大佛寺夜景</span>
+                  <span class="chip">椰子炖鸡</span>
+                  <span class="chip">龟苓膏</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="day1">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Day 1 · 老广州慢走</p>
+              <h2>早茶开局，西关接上，沙面放慢</h2>
+              <p class="subcopy">
+                这一天不要把景点当清单刷。陈家祠看细节，永庆坊吃一路，沙面留给下午光线，晚餐再回北京路周边。
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="time-card">
+              <div class="time">08:00<br />09:30</div>
+              <article>
+                <h3>早茶：陶陶居、点都德或银灯食府</h3>
+                <p>
+                  第一次来广州可以选陶陶居北京路店，出品稳、离住处近。想游客友好就点都德惠福路店，想老派酒楼感就去银灯食府。
+                </p>
+                <div class="chips">
+                  <span class="chip">虾饺</span>
+                  <span class="chip">烧卖</span>
+                  <span class="chip">红米肠</span>
+                  <span class="chip">艇仔粥</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">09:45<br />11:30</div>
+              <article>
+                <h3>陈家祠：看岭南建筑的密集细节</h3>
+                <p>
+                  木雕、砖雕、灰塑、陶塑都集中在这里。建议留出完整时间，别只拍大门，屋檐、梁架、窗棂都值得慢慢看。
+                </p>
+                <div class="chips">
+                  <span class="chip">广东民间工艺博物馆</span>
+                  <span class="chip">岭南建筑</span>
+                  <span class="chip">细节控友好</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">11:45<br />14:30</div>
+              <article>
+                <h3>永庆坊、恩宁路、西关：边走边吃</h3>
+                <p>
+                  从陈家祠过去很顺。荔枝湾涌、永庆坊、恩宁路、粤剧艺术博物馆外观可以串起来，中间插入双皮奶、牛杂、云吞面。
+                </p>
+                <div class="chips">
+                  <span class="chip">南信牛奶甜品</span>
+                  <span class="chip">仁信双皮奶</span>
+                  <span class="chip">牛杂</span>
+                  <span class="chip">云吞面</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">14:45<br />16:30</div>
+              <article>
+                <h3>沙面：下午只负责慢慢走</h3>
+                <p>
+                  沙面的节奏和北京路不同，适合拍照、喝东西、在树荫里散步。这里不用刷点，给自己一点空白时间。
+                </p>
+                <div class="chips">
+                  <span class="chip">欧陆建筑</span>
+                  <span class="chip">树荫散步</span>
+                  <span class="chip">不赶路</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="time-card">
+              <div class="time">16:45<br />17:30</div>
+              <article>
+                <h3>石室圣心大教堂：按开放时间灵活处理</h3>
+                <p>
+                  如果时间合适就进去看看；如果开放窗口不顺，只看外观也可以。它离北京路不远，但不值得为了它打乱晚饭节奏。
+                </p>
+                <div class="chips">
+                  <span class="chip">看当天开放</span>
+                  <span class="chip">可只看外观</span>
+                  <span class="chip">别影响晚餐</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="food" class="day-band">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">吃什么</p>
+              <h2>三种收官方式，看你们那晚还剩多少胃口</h2>
+              <p class="subcopy">
+                这份行程的灵魂不是“打卡多”，而是把广州的日常味道吃得完整一点。
+              </p>
+            </div>
+          </div>
+
+          <div class="food-grid">
+            <article class="food-card">
+              <div class="food-visual"><span class="food-mark">烟火</span></div>
+              <div class="food-body">
+                <h3>北京路周边小吃线</h3>
+                <p>适合不想再打车跑远。煲仔饭、肠粉、牛腩粉、炖品、双皮奶可以拆成一条散步式晚餐。</p>
+                <ul class="compact-list">
+                  <li>超记或民记煲仔饭：腊味、窝蛋牛肉。</li>
+                  <li>银记肠粉：鲜虾牛肉肠、艇仔粥。</li>
+                  <li>达杨炖品：椰子炖鸡、花旗参炖鸡。</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <div class="food-visual"><span class="food-mark">正餐</span></div>
+              <div class="food-body">
+                <h3>粤菜酒楼线</h3>
+                <p>适合想坐下来慢慢吃。向群、广州酒家、陶陶居都能把经典粤菜点齐。</p>
+                <ul class="compact-list">
+                  <li>葱油鸡、文昌鸡、烧鹅，先点一道主菜。</li>
+                  <li>咕噜肉、啫啫菜心、炒牛河，适合共享。</li>
+                  <li>人多就加例汤，节奏会舒服很多。</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <div class="food-visual"><span class="food-mark">收官</span></div>
+              <div class="food-body">
+                <h3>惠食佳啫啫煲线</h3>
+                <p>如果第一晚没去，第二晚就把它当作收官大餐。猛火砂锅、锅气和热闹感都很有广州记忆点。</p>
+                <ul class="compact-list">
+                  <li>啫啫黄鳝、啫啫牛舌，适合重口一点的朋友。</li>
+                  <li>古法烧乳鸽、椒盐濑尿虾，桌上会更完整。</li>
+                  <li>最后用杨枝甘露或炖品收口。</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="share">
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">微信群分享</p>
+              <h2>发给同行人的短文案</h2>
+              <p class="subcopy">
+                点复制后直接丢进群里，大家先看大方向，再决定餐厅排队和船票时间。
+              </p>
+            </div>
+          </div>
+
+          <div class="share-panel">
+            <div>
+              <div class="share-copy" id="shareText">广州一天半我建议这么玩：住北京路附近，第一晚先吃惠食佳/惠福路粤菜，再去天字码头或大沙头码头珠江夜游，回来逛北京路和大佛寺，文明路喝炖品。
+
+第二天早茶开局，去陈家祠看岭南建筑，再走永庆坊/恩宁路吃西关小吃，下午沙面慢慢散步，石室圣心大教堂按开放时间决定，晚上回北京路附近吃煲仔饭、向群/广州酒家，或者补一顿啫啫煲。</div>
+              <div class="share-actions">
+                <button class="btn" type="button" data-copy-share>复制文案</button>
+                <button class="btn alt" type="button" data-share-page>分享本页</button>
+              </div>
+            </div>
+
+            <aside class="poster" aria-label="分享封面预览">
+              <img src="assets/guangzhou-36h-hero.png" alt="广州 36 小时行程封面图" />
+              <div class="poster-text">
+                <strong>广州 36 小时</strong>
+                <span>北京路出发，一天半吃进老城夜色里。</span>
+              </div>
+            </aside>
+          </div>
+
+          <div class="sources">
+            <p>
+              信息参考：广州北京路夜间消费集聚区、珠江夜游码头、陈家祠开放信息、永庆坊介绍、沙面和石室圣心大教堂攻略，以及你提供的餐厅建议。出发前请再用大众点评或高德确认餐厅营业、排队和景点开放时间。
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <strong>写给这趟广州短途</strong>
+        <span>别把广州玩成任务表。住在北京路，慢慢吃，慢慢走，灯一亮就去江边。</span>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" id="toast">已复制，可以发到微信群了</div>
+
+    <script>
+      const toast = document.querySelector("#toast");
+      const shareText = document.querySelector("#shareText");
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        window.setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      async function copyText(text) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast("已复制，可以发到微信群了");
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(shareText);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          showToast("已选中文案，可手动复制");
+        }
+      }
+
+      async function sharePage() {
+        const title = document.title;
+        const text = "广州一天半行程：北京路、珠江夜游、陈家祠、永庆坊、沙面和粤菜美食。";
+        const url = window.location.href;
+
+        if (navigator.share) {
+          try {
+            await navigator.share({ title, text, url });
+            return;
+          } catch {
+            copyText(`${title}\n${text}\n${url}`);
+            return;
+          }
+        }
+
+        copyText(`${title}\n${text}\n${url}`);
+      }
+
+      document.querySelectorAll("[data-copy-share]").forEach((button) => {
+        button.addEventListener("click", () => copyText(shareText.textContent.trim()));
+      });
+
+      document.querySelectorAll("[data-share-page]").forEach((button) => {
+        button.addEventListener("click", sharePage);
+      });
+    </script>
+  </body>
+</html>
